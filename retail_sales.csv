@@ -1,0 +1,6 @@
+order_id,order_date,region,category,product,quantity,unit_price,unit_cost,sales,profit,payment_method
+ORD001,2026-01-01,North,Electronics,Headphones,2,1800,1100,3600,1400,UPI
+ORD002,2026-01-02,South,Clothing,Jeans,3,1400,750,4200,1950,Card
+ORD003,2026-01-03,East,Home,Mixer,1,2600,1650,2600,950,Cash
+ORD004,2026-01-04,West,Stationery,Backpack,2,1100,620,2200,960,UPI
+ORD005,2026-01-05,North,Clothing,T-Shirt,4,500,220,2000,1120,Card
