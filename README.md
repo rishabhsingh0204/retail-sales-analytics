@@ -25,4 +25,4 @@ A simulated retail dataset containing 5 sample transactions.
 pip install -r requirements.txt
 streamlit run app.py
 ```
-- GitHub: https://github.com/rishabhsingh0204/retail-sales-analytics
+Project Link ---> https://retail-sales-analytics-mvkgayxbx4wkpxte4qxglu.streamlit.app/
